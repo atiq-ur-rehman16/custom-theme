@@ -1,0 +1,150 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "neutral",
+          "color": "#989898",
+          "name": "Neutral"
+        },
+        {
+          "slug": "dark-blue",
+          "color": "#223055",
+          "name": "Dark Blue"
+        },
+        {
+          "slug": "light-blue",
+          "color": "#14b1e7",
+          "name": "Light Blue"
+        },
+        {
+          "slug": "accent-gold",
+          "color": "#f2b11d",
+          "name": "Accent Gold"
+        },
+        {
+          "slug": "accent-lime",
+          "color": "#bac72f",
+          "name": "Accent Lime"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "primary-gradient",
+          "gradient": "linear-gradient(135deg, #11364a 0%, #0b7da5 100%)",
+          "name": "Primary Blue Gradient"
+        }
+      ],
+      "custom": true,
+      "link": true,
+      "background": true
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "'Quattrocento', serif",
+          "name": "Quattrocento",
+          "slug": "quattrocento",
+          "fontFace": [
+            {
+              "fontFamily": "'Quattrocento', serif",
+              "fontWeight": "400",
+              "fontStyle": "normal",
+              "src": [
+                {
+                  "url": "https://fonts.gstatic.com/s/quattrocento/v16/4UaErEJCrhhnVA3DgluAx63j5pZaZA.woff2",
+                  "format": "woff2"
+                }
+              ]
+            },
+            {
+              "fontFamily": "'Quattrocento', serif",
+              "fontWeight": "700",
+              "fontStyle": "normal",
+              "src": [
+                {
+                  "url": "https://fonts.gstatic.com/s/quattrocento/v16/4UaDrEJCrhhnVA3DgluAx63xypJ9QZaL.woff2",
+                  "format": "woff2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "fontFamily": "'Inter', sans-serif",
+          "name": "Inter",
+          "slug": "inter",
+          "fontFace": [
+            {
+              "fontFamily": "'Inter', sans-serif",
+              "fontWeight": "200",
+              "fontStyle": "normal",
+              "src": [
+                {
+                  "url": "https://fonts.gstatic.com/s/inter/v12/UcC54Jy0OZ1aHx0Ulgw.woff2",
+                  "format": "woff2"
+                }
+              ]
+            },
+            {
+              "fontFamily": "'Inter', sans-serif",
+              "fontWeight": "200",
+              "fontStyle": "italic",
+              "src": [
+                {
+                  "url": "https://fonts.gstatic.com/s/inter/v12/UcC34Jy0OZ1aHx0Ulp8l.woff2",
+                  "format": "woff2"
+                }
+              ]
+            },
+            {
+              "fontFamily": "'Inter', sans-serif",
+              "fontWeight": "400",
+              "fontStyle": "normal",
+              "src": [
+                {
+                  "url": "https://fonts.gstatic.com/s/inter/v12/UcC94Jy0OZ1aHx0UjQY.woff2",
+                  "format": "woff2"
+                }
+              ]
+            },
+            {
+              "fontFamily": "'Inter', sans-serif",
+              "fontWeight": "400",
+              "fontStyle": "italic",
+              "src": [
+                {
+                  "url": "https://fonts.gstatic.com/s/inter/v12/UcC74Jy0OZ1aHx0UlpYg.woff2",
+                  "format": "woff2"
+                }
+              ]
+            },
+            {
+              "fontFamily": "'Inter', sans-serif",
+              "fontWeight": "700",
+              "fontStyle": "normal",
+              "src": [
+                {
+                  "url": "https://fonts.gstatic.com/s/inter/v12/UcC54Jy0OZ1aHx0Ulgw.woff2",
+                  "format": "woff2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header",
+      "description": "Main site header."
+    }
+  ]
+}
