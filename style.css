@@ -4,3 +4,62 @@ Author: Atiq Ur Rehman
 Version: 1.0.0
 Description: A custom theme for WordPress with a unique design and features.
 */
+
+.mainHeader {
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  padding: 1rem 0;
+}
+
+.mainHeader nav a {
+  color: #fff;
+}
+/* Base font styles */
+body {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Quattrocento", serif;
+  font-weight: 700;
+}
+
+/* content width fixes */
+.entry-content,
+.wp-block-post-content,
+.wp-block-group.is-layout-constrained {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+.wp-block-group.alignwide {
+  max-width: 1200px !important;
+  width: 100% !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+.wp-bloxk-group.alignfull {
+  width: 100vw !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+:root :where(.wp-block-group) {
+  background: transparent;
+}
+footer.mainFooter {
+  background-image: linear-gradient(180deg, #0b7da5 0%, #11364a 100%);
+  color: #fff;
+  padding: 2rem 1rem;
+}
+footer.mainFooter h1 {
+  margin: 0;
+  font-size: 20px;
+}
+.mainFooter .copyright {
+  text-align: right;
+}

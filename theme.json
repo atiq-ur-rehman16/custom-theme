@@ -2,35 +2,25 @@
   "$schema": "https://schemas.wp.org/trunk/theme.json",
   "version": 2,
   "settings": {
+    "layout": {
+      "contentSize": "800px",
+      "wideSize": "1200px"
+    },
     "appearanceTools": true,
+    "spacing": {
+      "blockGap": true,
+      "margin": true,
+      "padding": true,
+      "units": ["px", "em", "rem", "vh", "vw", "%"]
+    },
     "color": {
       "defaultPalette": false,
       "palette": [
-        {
-          "slug": "neutral",
-          "color": "#989898",
-          "name": "Neutral"
-        },
-        {
-          "slug": "dark-blue",
-          "color": "#223055",
-          "name": "Dark Blue"
-        },
-        {
-          "slug": "light-blue",
-          "color": "#14b1e7",
-          "name": "Light Blue"
-        },
-        {
-          "slug": "accent-gold",
-          "color": "#f2b11d",
-          "name": "Accent Gold"
-        },
-        {
-          "slug": "accent-lime",
-          "color": "#bac72f",
-          "name": "Accent Lime"
-        }
+        { "slug": "neutral", "color": "#989898", "name": "Neutral" },
+        { "slug": "dark-blue", "color": "#223055", "name": "Dark Blue" },
+        { "slug": "light-blue", "color": "#14b1e7", "name": "Light Blue" },
+        { "slug": "accent-gold", "color": "#f2b11d", "name": "Accent Gold" },
+        { "slug": "accent-lime", "color": "#bac72f", "name": "Accent Lime" }
       ],
       "gradients": [
         {
@@ -55,10 +45,7 @@
               "fontWeight": "400",
               "fontStyle": "normal",
               "src": [
-                {
-                  "url": "https://fonts.gstatic.com/s/quattrocento/v16/4UaErEJCrhhnVA3DgluAx63j5pZaZA.woff2",
-                  "format": "woff2"
-                }
+                "https://fonts.gstatic.com/s/quattrocento/v16/4UaErEJCrhhnVA3DgluAx63j5pZaZA.woff2"
               ]
             },
             {
@@ -66,10 +53,7 @@
               "fontWeight": "700",
               "fontStyle": "normal",
               "src": [
-                {
-                  "url": "https://fonts.gstatic.com/s/quattrocento/v16/4UaDrEJCrhhnVA3DgluAx63xypJ9QZaL.woff2",
-                  "format": "woff2"
-                }
+                "https://fonts.gstatic.com/s/quattrocento/v16/4UaDrEJCrhhnVA3DgluAx63xypJ9QZaL.woff2"
               ]
             }
           ]
@@ -84,10 +68,7 @@
               "fontWeight": "200",
               "fontStyle": "normal",
               "src": [
-                {
-                  "url": "https://fonts.gstatic.com/s/inter/v12/UcC54Jy0OZ1aHx0Ulgw.woff2",
-                  "format": "woff2"
-                }
+                "https://fonts.gstatic.com/s/inter/v12/UcC54Jy0OZ1aHx0Ulgw.woff2"
               ]
             },
             {
@@ -95,10 +76,7 @@
               "fontWeight": "200",
               "fontStyle": "italic",
               "src": [
-                {
-                  "url": "https://fonts.gstatic.com/s/inter/v12/UcC34Jy0OZ1aHx0Ulp8l.woff2",
-                  "format": "woff2"
-                }
+                "https://fonts.gstatic.com/s/inter/v12/UcC34Jy0OZ1aHx0Ulp8l.woff2"
               ]
             },
             {
@@ -106,10 +84,7 @@
               "fontWeight": "400",
               "fontStyle": "normal",
               "src": [
-                {
-                  "url": "https://fonts.gstatic.com/s/inter/v12/UcC94Jy0OZ1aHx0UjQY.woff2",
-                  "format": "woff2"
-                }
+                "https://fonts.gstatic.com/s/inter/v12/UcC94Jy0OZ1aHx0UjQY.woff2"
               ]
             },
             {
@@ -117,10 +92,7 @@
               "fontWeight": "400",
               "fontStyle": "italic",
               "src": [
-                {
-                  "url": "https://fonts.gstatic.com/s/inter/v12/UcC74Jy0OZ1aHx0UlpYg.woff2",
-                  "format": "woff2"
-                }
+                "https://fonts.gstatic.com/s/inter/v12/UcC74Jy0OZ1aHx0UlpYg.woff2"
               ]
             },
             {
@@ -128,10 +100,7 @@
               "fontWeight": "700",
               "fontStyle": "normal",
               "src": [
-                {
-                  "url": "https://fonts.gstatic.com/s/inter/v12/UcC54Jy0OZ1aHx0Ulgw.woff2",
-                  "format": "woff2"
-                }
+                "https://fonts.gstatic.com/s/inter/v12/UcC54Jy0OZ1aHx0Ulgw.woff2"
               ]
             }
           ]
@@ -139,12 +108,44 @@
       ]
     }
   },
+  "styles": {
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--inter)",
+      "fontSize": "18px",
+      "lineHeight": "1.6"
+    },
+    "layout": {
+      "contentSize": "800px",
+      "wideSize": "1200px"
+    },
+    "spacing": {
+      "blockGap": "1.5rem"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--quattrocento)",
+          "fontWeight": "700",
+          "lineHeight": "1.2"
+        }
+      },
+      "link": {
+        "typography": {
+          "textDecoration": "underline"
+        }
+      }
+    }
+  },
   "templateParts": [
     {
       "name": "header",
       "title": "Header",
-      "area": "header",
-      "description": "Main site header."
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
     }
   ]
 }
